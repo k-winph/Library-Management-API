@@ -1,35 +1,35 @@
 [
   {
-    "id": "book-001",
-    "title": "The Great Gatsby",
-    "isbn": "978-0-7432-7356-5",
-    "authorId": "author-001",
-    "categoryId": "category-001",
-    "publishedYear": 1925,
-    "availableCopies": 5,
-    "totalCopies": 9,
-    "createdAt": "2024-08-14T10:30:00.000Z"
-  },
-  {
-    "id": "book-002",
-    "title": "To Kill a Mockingbird",
-    "isbn": "978-0-06-112008-4",
-    "authorId": "author-002",
-    "categoryId": "category-001",
-    "publishedYear": 1960,
-    "availableCopies": 2,
-    "totalCopies": 4,
-    "createdAt": "2024-08-14T10:31:00.000Z"
-  },
-  {
-    "id": "book-003",
+    "id": "book-101",
     "title": "1984",
     "isbn": "978-0-452-28423-4",
-    "authorId": "author-003",
-    "categoryId": "category-002",
+    "authorId": "author-101",
+    "categoryId": "category-201",
     "publishedYear": 1949,
-    "availableCopies": 1,
-    "totalCopies": 3,
-    "createdAt": "2024-08-14T10:32:00.000Z"
+    "availableCopies": 4,
+    "totalCopies": 6,
+    "createdAt": "2025-01-10T10:00:00.000Z"
+  },
+  {
+    "id": "book-102",
+    "title": "Kafka on the Shore",
+    "isbn": "978-1-4000-7927-0",
+    "authorId": "author-102",
+    "categoryId": "category-202",
+    "publishedYear": 2002,
+    "availableCopies": 5,
+    "totalCopies": 5,
+    "createdAt": "2025-01-11T09:30:00.000Z"
+  },
+  {
+    "id": "book-103",
+    "title": "Pride and Prejudice",
+    "isbn": "978-0-19-953556-9",
+    "authorId": "author-103",
+    "categoryId": "category-203",
+    "publishedYear": 1813,
+    "availableCopies": 2,
+    "totalCopies": 4,
+    "createdAt": "2025-01-12T14:00:00.000Z"
   }
 ]

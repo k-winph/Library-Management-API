@@ -1,20 +1,20 @@
 [
     {
-        "id": "category-001",
-        "name": "Classic Literature",
-        "description": "Timeless literary works that have stood the test of time",
-        "createdAt": "2024-08-14T10:30:00.000Z"
+        "id": "category-101",
+        "name": "Dystopian",
+        "description": "Novels set in dystopian societies",
+        "createdAt": "2025-01-05T08:00:00.000Z"
     },
     {
-        "id": "category-002",
-        "name": "Dystopian Fiction",
-        "description": "Literature depicting imaginary societies where something is terribly wrong",
-        "createdAt": "2024-08-14T10:31:00.000Z"
+        "id": "category-102",
+        "name": "Contemporary Fiction",
+        "description": "Modern fiction works",
+        "createdAt": "2025-01-06T12:45:00.000Z"
     },
     {
-        "id": "category-003",
-        "name": "Science Fiction",
-        "description": "Fiction dealing with futuristic concepts and advanced technology",
-        "createdAt": "2024-08-14T10:32:00.000Z"
+        "id": "category-103",
+        "name": "Romance",
+        "description": "Romantic stories with strong characters",
+        "createdAt": "2025-01-07T07:30:00.000Z"
     }
 ]
